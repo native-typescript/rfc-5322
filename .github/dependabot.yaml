@@ -1,4 +1,8 @@
-registries: {}
+registries:
+  npm_registry:
+    token: "${{secrets.NPM__REGISTRY__ACCESS_TOKEN}}"
+    type: "npm-registry"
+    url: "https://registry.npmjs.org"
 updates:
   - commit-message:
       prefix: "chore: "
@@ -14,6 +18,16 @@ updates:
     package-ecosystem: "github-actions"
     pull-request-branch-name:
       separator: "-"
+    schedule:
+      interval: "daily"
+  - commit-message:
+      prefix: "chore: "
+    directory: "/"
+    package-ecosystem: "npm"
+    pull-request-branch-name:
+      separator: "-"
+    registries:
+      - "npm_registry"
     schedule:
       interval: "daily"
 version: 2
