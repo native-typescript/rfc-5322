@@ -3,6 +3,14 @@ updates:
   - commit-message:
       prefix: "chore: "
     directory: "/"
+    package-ecosystem: "devcontainers"
+    pull-request-branch-name:
+      separator: "-"
+    schedule:
+      interval: "daily"
+  - commit-message:
+      prefix: "chore: "
+    directory: "/"
     package-ecosystem: "github-actions"
     pull-request-branch-name:
       separator: "-"
