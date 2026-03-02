@@ -551,8 +551,14 @@ export default [
 					zones: [
 						{
 							except: [],
-							from: `./!(node_modules|testing)/**/*`,
-							message: `The testing module should not import non-testing code.`,
+							from: `./!(node_modules|source)/**/*`,
+							message: `The source module should not import non-source code.`,
+							target: `./source/**/!(*.test).{js,ts}`,
+						},
+						{
+							except: [],
+							from: `./!(node_modules|source|testing)/**/*`,
+							message: `The testing module should not import non-source code or non-testing code.`,
 							target: `./testing/**/*`,
 						},
 						{
