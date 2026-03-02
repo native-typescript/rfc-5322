@@ -18,5 +18,9 @@ RUN cp -r /tmp/node-v${NODE_JS__VERSION}-linux-x64/* /usr/local/
 ARG NODE_JS__VERSION
 RUN rm -rf /tmp/node.tar.xz /tmp/node-v${NODE_JS__VERSION}-linux-x64
 RUN apt-get update && apt-get install -y --no-install-recommends libatomic1 && rm -rf /var/lib/apt/lists/*
+ARG DOCKER_GID
+RUN groupadd -g ${DOCKER_GID} docker
+RUN usermod -aG docker developer
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates docker-cli docker-compose && rm -rf /var/lib/apt/lists/*
 USER developer
 WORKDIR /home/developer/rfc-5322
