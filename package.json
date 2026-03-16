@@ -9,6 +9,8 @@
 	},
 	"description": "",
 	"devDependencies": {
+		"@commitlint/cli": "21.3.0",
+		"@commitlint/types": "21.3.0",
 		"@stylistic/eslint-plugin": "6.1.0",
 		"@types/node": "26.6.12",
 		"@typescript-eslint/eslint-plugin": "8.76.0",
@@ -33,6 +35,8 @@
 		"url": "git+https://github.com/native-typescript/rfc-5322.git"
 	},
 	"scripts": {
+		"commitlint:check:last": "commitlint --last --strict",
+		"commitlint:check:range": "commitlint --strict",
 		"eslint:check": "eslint --max-warnings=0 .",
 		"eslint:fix": "eslint --fix --max-warnings=0 .",
 		"prettier:check": "prettier --check .",
