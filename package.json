@@ -9,6 +9,8 @@
 	},
 	"description": "An implementation of RFC 5322 in TypeScript.",
 	"devDependencies": {
+		"@commitlint/cli": "21.2.3",
+		"@commitlint/types": "21.2.3",
 		"@stylistic/eslint-plugin": "5.10.0",
 		"@types/node": "25.9.1",
 		"@typescript-eslint/eslint-plugin": "8.72.2",
@@ -33,6 +35,8 @@
 		"url": "git+https://github.com/native-typescript/rfc-5322.git"
 	},
 	"scripts": {
+		"commitlint:check:last": "commitlint --last --strict",
+		"commitlint:check:range": "commitlint --strict",
 		"eslint:check": "eslint --max-warnings=0 .",
 		"eslint:fix": "eslint --fix --max-warnings=0 .",
 		"prettier:check": "prettier --check .",
