@@ -11,6 +11,7 @@
 	"devDependencies": {
 		"@commitlint/cli": "21.2.3",
 		"@commitlint/types": "21.2.3",
+		"@release-it/conventional-changelog": "12.0.2",
 		"@stylistic/eslint-plugin": "5.10.0",
 		"@types/node": "25.9.1",
 		"@typescript-eslint/eslint-plugin": "8.72.2",
@@ -21,6 +22,7 @@
 		"eslint-plugin-unused-imports": "4.4.1",
 		"jiti": "2.7.0",
 		"prettier": "3.9.6",
+		"release-it": "21.1.0",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.72.2"
 	},
@@ -30,6 +32,9 @@
 	},
 	"homepage": "https://github.com/native-typescript/rfc-5322#readme",
 	"name": "@native-typescript/rfc-5322",
+	"publishConfig": {
+		"access": "public"
+	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/native-typescript/rfc-5322.git"
@@ -41,6 +46,7 @@
 		"eslint:fix": "eslint --fix --max-warnings=0 .",
 		"prettier:check": "prettier --check .",
 		"prettier:fix": "prettier --write .",
+		"release-it": "release-it --config='./release-it.config.ts'",
 		"typescript:check": "tsc"
 	},
 	"type": "module",
