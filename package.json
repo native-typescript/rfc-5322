@@ -9,8 +9,17 @@
 	},
 	"description": "An implementation of RFC 5322 in TypeScript.",
 	"devDependencies": {
+		"@stylistic/eslint-plugin": "5.10.0",
 		"@types/node": "25.9.1",
-		"typescript": "6.0.3"
+		"@typescript-eslint/eslint-plugin": "8.72.2",
+		"@typescript-eslint/parser": "8.72.2",
+		"eslint": "10.4.0",
+		"eslint-plugin-import-x": "4.16.2",
+		"eslint-plugin-perfectionist": "5.9.0",
+		"eslint-plugin-unused-imports": "4.4.1",
+		"jiti": "2.7.0",
+		"typescript": "6.0.3",
+		"typescript-eslint": "8.72.2"
 	},
 	"engines": {
 		"node": ">=26.9.0",
@@ -23,6 +32,8 @@
 		"url": "git+https://github.com/native-typescript/rfc-5322.git"
 	},
 	"scripts": {
+		"eslint:check": "eslint --max-warnings=0 .",
+		"eslint:fix": "eslint --fix --max-warnings=0 .",
 		"typescript:check": "tsc"
 	},
 	"type": "module",
