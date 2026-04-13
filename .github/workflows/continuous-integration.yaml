@@ -27,7 +27,7 @@ jobs:
         run: |
           git commit --allow-empty --message "${{github.event.pull_request.title}}"
       - env:
-          NODE_OPTIONS: ""
+          NODE_OPTIONS: "--import=@native-typescript/loader-of-typescript-for-node-js/entrypoint"
         name: "Run the commitlint check"
         run: |
           npm run commitlint:check:last
@@ -46,7 +46,7 @@ jobs:
         run: |
           npm ci --registry=https://registry.npmjs.org --//registry.npmjs.org/:_authToken=${{secrets.NPM__REGISTRY__ACCESS_TOKEN}}
       - env:
-          NODE_OPTIONS: ""
+          NODE_OPTIONS: "--import=@native-typescript/loader-of-typescript-for-node-js/entrypoint"
         name: "Run the ESLint check"
         run: |
           npm run eslint:check
@@ -65,7 +65,7 @@ jobs:
         run: |
           npm ci --registry=https://registry.npmjs.org --//registry.npmjs.org/:_authToken=${{secrets.NPM__REGISTRY__ACCESS_TOKEN}}
       - env:
-          NODE_OPTIONS: ""
+          NODE_OPTIONS: "--import=@native-typescript/loader-of-typescript-for-node-js/entrypoint"
         name: "Run the Prettier check"
         run: |
           npm run prettier:check
@@ -84,7 +84,7 @@ jobs:
         run: |
           npm ci --registry=https://registry.npmjs.org --//registry.npmjs.org/:_authToken=${{secrets.NPM__REGISTRY__ACCESS_TOKEN}}
       - env:
-          NODE_OPTIONS: ""
+          NODE_OPTIONS: "--import=@native-typescript/loader-of-typescript-for-node-js/entrypoint"
         name: "Run the TypeScript check"
         run: |
           npm run typescript:check
