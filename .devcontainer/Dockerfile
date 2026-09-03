@@ -24,3 +24,4 @@ RUN usermod -aG docker developer
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates docker-cli docker-compose && rm -rf /var/lib/apt/lists/*
 USER developer
 WORKDIR /home/developer/rfc-5322
+RUN curl -fsSL https://opencode.ai/install | bash
