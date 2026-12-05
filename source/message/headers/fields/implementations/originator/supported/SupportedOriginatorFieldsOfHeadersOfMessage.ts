@@ -1,0 +1,4 @@
+import type {implementations_} from "../implementations/module.ts";
+export type SupportedOriginatorFieldsOfHeadersOfMessage =
+	| implementations_.withJustOneMailboxInFrom_.WithJustOneMailboxInFromOriginatorFieldsOfHeadersOfMessage
+	| implementations_.withMoreThanOneMailboxInFrom_.WithMoreThanOneMailboxInFromOriginatorFieldsOfHeadersOfMessage;

@@ -1,0 +1,4 @@
+import type {implementations_} from "../implementations/module.ts";
+export type SupportedBlockOfResentFieldsOfHeadersOfMessage =
+	| implementations_.withJustOneMailboxInFrom_.WithJustOneMailboxInFromBlockOfResentFieldsOfHeadersOfMessage
+	| implementations_.withMoreThanOneMailboxInFrom_.WithMoreThanOneMailboxInFromBlockOfResentFieldsOfHeadersOfMessage;

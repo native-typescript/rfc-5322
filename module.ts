@@ -1,1 +1,1 @@
-export type * as rfc5322_ from "./index.ts";
+export * as rfc5322_ from "./index.ts";
