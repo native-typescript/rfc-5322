@@ -14,7 +14,7 @@
 	"description": "An implementation of RFC 5322 in TypeScript.",
 	"devDependencies": {
 		"@commitlint/cli": "21.2.3",
-		"@commitlint/types": "21.2.3",
+		"@commitlint/types": "21.3.0",
 		"@native-typescript/loader-of-typescript-for-node-js": "5.0.0",
 		"@native-typescript/stringifying-arktype-errors": "4.0.0",
 		"@release-it/conventional-changelog": "12.0.2",
