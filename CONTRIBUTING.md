@@ -22,10 +22,9 @@
 - [README.md](https://en.wikipedia.org/wiki/README);
 - [release-it.config.ts](https://github.com/release-it/release-it/blob/main/docs/configuration.md#configuration) – Configuration of [release-it](https://github.com/release-it/release-it);
 - source – Source code;
-  - features – Features;
   - index.ts – Index;
+  - message – Message;
   - module.ts – Module;
-  - utilities – Utilities;
 - testing – Testing code;
   - core – Core modules;
   - docker-compose.yaml – Configuration of [Docker Compose](https://docs.docker.com/compose) for the tests;
