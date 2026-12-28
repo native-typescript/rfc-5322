@@ -21,7 +21,7 @@
 		"@stylistic/eslint-plugin": "6.1.0",
 		"@types/node": "26.6.12",
 		"@typescript-eslint/eslint-plugin": "8.76.0",
-		"@typescript-eslint/parser": "8.76.0",
+		"@typescript-eslint/parser": "8.77.0",
 		"arktype": "3.0.10",
 		"eslint": "10.17.0",
 		"eslint-plugin-import-x": "4.20.3",
