@@ -18,7 +18,7 @@
 		"@native-typescript/loader-of-typescript-for-node-js": "10.0.0",
 		"@native-typescript/stringifying-arktype-errors": "10.0.0",
 		"@release-it/conventional-changelog": "12.0.2",
-		"@stylistic/eslint-plugin": "6.1.0",
+		"@stylistic/eslint-plugin": "6.1.1",
 		"@types/node": "26.6.12",
 		"@typescript-eslint/eslint-plugin": "8.76.0",
 		"@typescript-eslint/parser": "8.76.0",
